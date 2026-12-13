@@ -34,3 +34,4 @@
 [/background-block][/align][/box]
 
 [center][font=Futura, Futura, sans-serif][size=110][b][i][color=#014E77]Special Edition | July 2026[/color][/i][/b][/size][/font][/center]
+
